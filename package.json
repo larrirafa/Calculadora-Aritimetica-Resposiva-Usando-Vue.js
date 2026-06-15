@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-vue",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Calculadora aritmética reativa construída com Vue 3 + Vite",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}

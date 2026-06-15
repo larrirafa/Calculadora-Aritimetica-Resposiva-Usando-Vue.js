@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Manrope:wght@400;600;800&display=swap');
+
+:root {
+  --paper: #f8f7f2;
+  --grid-line: #e4e1d6;
+  --ink: #232323;
+  --ink-soft: #6f6b60;
+  --display-bg: #c9d6c0;
+  --display-ink: #2b3a2f;
+  --accent: #e8743b;
+  --accent-soft: #f4c9b4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Manrope', system-ui, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+#app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
